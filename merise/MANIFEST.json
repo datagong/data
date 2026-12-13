@@ -1,0 +1,27 @@
+{
+ "file": "emprunts_bibliotheque.csv",
+ "description": "Export à plat des emprunts d'une bibliothèque municipale fictive : une ligne par emprunt",
+ "generator": "DATAGONG-IO/notebook-modelisation-merise, scripts/generate_library_export.py",
+ "seed": 12,
+ "rows": 400,
+ "columns": [
+  "numero_emprunt",
+  "date_emprunt",
+  "date_retour",
+  "numero_adherent",
+  "nom_adherent",
+  "prenom_adherent",
+  "email_adherent",
+  "date_inscription",
+  "isbn",
+  "titre",
+  "annee_parution",
+  "auteurs"
+ ],
+ "members": 60,
+ "books": 84,
+ "loans_not_returned": 7,
+ "bytes": 61120,
+ "sha256": "357baeae270371866f9fb1bc7bea3177e824bcc23bb3250dd0b307912c246efa",
+ "licence": "Données fictives produites par DATAGONG avec Faker, aucune personne réelle"
+}
